@@ -77,7 +77,11 @@
 
 ## Баги и идеи
 
-Пиши через кнопку «Сообщить об ошибке» в главном меню игры. Новости и обсуждение в Telegram: [t.me/card_wars](https://t.me/card_wars).
+Пиши через кнопку «Сообщить об ошибке» в главном меню игры. Новости и обсуждение в Telegram: [t.me/card_wars](https://t.me/card_wars) и в нашем [Discord](https://discord.gg/hDNwrYtvy).
+
+## Исходный код
+
+Код игры открыт: [kiberbus/card-wars-source](https://github.com/kiberbus/card-wars-source). Там же написано, как запустить его в Godot и как предложить свою правку. Картинок и звуков в нём нет, проект берёт их из установленной игры.
 
 ## Права
 
